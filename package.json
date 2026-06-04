@@ -20,7 +20,7 @@
         "prettier-eslint": "^13.0.0"
     },
     "dependencies": {
-        "cypress": "^9.0.0",
+        "cypress": "^15.16.0",
         "cypress-image-snapshot": "^4.0.1",
         "dotenv": "^10.0.0"
     }
