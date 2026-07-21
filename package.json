@@ -14,10 +14,10 @@
         ]
     },
     "devDependencies": {
-        "@open-wc/eslint-config": "^7.0.0",
-        "eslint": "^8.2.0",
+        "@open-wc/eslint-config": "^13.1.0",
+        "eslint": "^10.7.0",
         "prettier": "^2.4.1",
-        "prettier-eslint": "^13.0.0"
+        "prettier-eslint": "^17.1.1"
     },
     "dependencies": {
         "cypress": "^9.0.0",
